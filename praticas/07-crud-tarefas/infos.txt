@@ -1,0 +1,5 @@
+MongoDB
+
+DB_HOST = cluster0.m3hwusc.mongodb.net
+DB_USER = GabrielRodrigues
+DB_PASS = 0kKvt7gtGDXVjAuq

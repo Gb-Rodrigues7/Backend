@@ -13,3 +13,7 @@ mongoose.connect('mongodb+srv://GabrielRodrigues:0kKvt7gtGDXVjAuq@cluster0.m3hwu
 .catch(err => {
     console.log("Erro ao conectar no banco MongoDB: ", err)
 })
+
+app.listen(3000, () => {
+    console.log("Aplicação rodando em http://localhost:3000")
+})
